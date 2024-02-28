@@ -1,7 +1,7 @@
 Wordlike
 ========
 
-[![image](https://github.com/jcreedcmu/wordlike/screenshot.png)](https://jcreedcmu.github.io/wordlike/)
+[![screenshot](https://github.com/jcreedcmu/wordlike/raw/main/screenshot.png)](https://jcreedcmu.github.io/wordlike/)
 
 This is a prototype of a tile-laying word game (like scrabble,
 bananagrams, etc.) with some extra mechanics that enable expansion
