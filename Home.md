@@ -11,7 +11,7 @@ defense games, etc.
 Playing
 =======
 
-There are letter tiles, which may be in your *rack* and in the *world*.
+There are letter tiles, which may be in your *rack* or in the *world*.
 Clicking in your rack makes new random tiles.
 
 At any given time you are either in a *safe* state or not. When you
@@ -23,7 +23,7 @@ the rack, and all letter tiles form valid words.
 Tools
 =====
 
-- Pointer
+- Pointer: drag tiles around, select
 - Hand
 - Dynamite
 - Bombs
