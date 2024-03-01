@@ -24,7 +24,7 @@ while your letter tiles are adjacent to them.
 Tools
 =====
 
-- Pointer: drag tiles around, or [select](../Selection) tiles.
+- Pointer: drag tiles around, or [select](Selection) tiles.
 - Hand: drag across the world to pan (this can also be done with any tool using the middle or right mouse button)
 - Dynamite: destroy tiles in the world or rack, or other items in the world
 - Bombs: destroy a large radius of things in the world
